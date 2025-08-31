@@ -77,6 +77,7 @@
 
 body {
   min-height: 100vh;
+  overflow: hidden;
   margin: 0;
   font-family: Poppins;
   color: #1e1e1e;
